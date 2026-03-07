@@ -1,0 +1,8 @@
+{
+  "name": "RVIVE",
+  "description": "A whimsical sanctuary for your thoughts, feelings, and memories. A private journaling app with AI reflection, scrapbooking, and deep insights in a pastel dreamy theme.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
